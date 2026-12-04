@@ -49,4 +49,4 @@ El modelo representa una relación **1:N** entre `Categoria` y `Producto` (*una 
 
 1. Clona o descarga el repositorio desde GitHub:
    ```bash
-   git clone [https://github.com/Olivertus/TALLER-PR-CTICO-SENTENCIAS-SQL-DDL-DML-Y-DQL.git](https://github.com/Olivertus/TALLER-PR-CTICO-SENTENCIAS-SQL-DDL-DML-Y-DQL.git)
+   git clone [https://github.com/Olivertus/TALLER-PRACTICO-SENTENCIAS-SQL-DDL-DML-Y-DQL.git)
