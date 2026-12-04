@@ -1,7 +1,5 @@
 # TiendaTecnologiaBD — Taller Práctico SQL (DDL, DML y DQL)
 
-**Actividad #3**
-
 Repositorio del taller práctico de fundamentos de bases de datos relacionales desarrollado en **MySQL / MySQL Workbench**, enfocado en el diseño, manipulación y consulta de datos para el catálogo e inventario de una tienda de tecnología-
 
 ---
