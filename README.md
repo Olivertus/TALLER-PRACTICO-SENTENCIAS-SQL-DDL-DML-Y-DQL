@@ -4,16 +4,6 @@
 
 Repositorio del taller práctico de fundamentos de bases de datos relacionales desarrollado en **MySQL / MySQL Workbench**, enfocado en el diseño, manipulación y consulta de datos para el catálogo e inventario de una tienda de tecnología-
 
-## Información académica
-
-* **Institución:** Campuslands
-* **Programa:** Software
-* **Módulo:** Introducción al Backend y Bases de Datos
-* **Estudiante:** Oliver Estivemsom Moreno Patiño (`@Olivertus`)
-* **Grupo:** A4
-* **Docente:** Duvan Yahir Sanabria
-* **Fecha de entrega:** 04 de diciembre de 2026
-
 ---
 
 ## Estructura del repositorio
